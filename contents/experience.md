@@ -1,5 +1,5 @@
 ### **Curiosity-Driven Agentic Pre-training & Continual Learning (Ongoing)**  
-**May 2026 – Present | AIR, Tsinghua University**  
+**June 2026 – September 2026 | AIR, Tsinghua University**  
 *Summer Intern (Streaming Memory Compression)*
 
 Co-architect an agentic pre-training paradigm for curiosity-driven autonomous exploration, enabling agents to distill underlying mechanisms beyond statistical data distributions. Design the Memory System within the Agent-Memory-World Model architecture, which manages the full lifecycle of streaming memory to enable lifelong adaptation.
@@ -18,7 +18,7 @@ Co-architect an agentic pre-training paradigm for curiosity-driven autonomous ex
 
 
 ### **Industrial Aluminum Processing VLA System Development (Ongoing)** 
-**March 2026 – Present | Robot and AI Lab, Tongji University**  
+**March 2026 – June 2026 | Robot and AI Lab, Tongji University**  
 *Core R&D Member (VLA & Lifelong Learning Mechanism)*
 
 Contribute to the development of a Vision-Language-Action (VLA) model for industrial aluminum sheet processing, built upon the LeRobot and StarVLA frameworks. Pioneer lifelong imitation learning paradigms to enable continuous, boundary-free skill acquisition in dynamic manufacturing environments.
