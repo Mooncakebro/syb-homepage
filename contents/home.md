@@ -12,7 +12,7 @@ I'm currently pursuing a Master's degree in Robotics and Artificial Intelligence
 - GPA: 4.83/5.0  
 - IELTS: 7.5
 
-**Tsinghua AIR**, Research Intern, Agent Memory & Continual Learning (2026.5 – Present)
+**Tsinghua AIR**, Research Intern, Agent Memory & Continual Learning (2026.6 – 2026.9)
 - Project Supervisor:[Prof. Yuanchun LI](https://ieeexplore.ieee.org/author/37086601044)
 
 **National University of Singapore**, Exchange student, 'Introduction to Industry 4.0' Program (2024.7)  <br>
@@ -25,4 +25,4 @@ I'm currently pursuing a Master's degree in Robotics and Artificial Intelligence
 - CET4: 621, CET6: 619
 
 #### Research Interests  
-Underwater Robotics, End-to-end Autonomous Driving, Lifelong Learning, Agent Memory, Robot Learning.
+Autonomous Systems, Continual Learning, Robot Learning.

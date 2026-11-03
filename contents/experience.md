@@ -1,12 +1,12 @@
-### **Curiosity-Driven Agentic Pre-training & Continual Learning (Ongoing)**  
+### **Curiosity-Driven Agentic Pre-training & Continual Learning**  
 **June 2026 – September 2026 | AIR, Tsinghua University**  
 *Summer Intern (Streaming Memory Compression)*
 
 Co-architect an agentic pre-training paradigm for curiosity-driven autonomous exploration, enabling agents to distill underlying mechanisms beyond statistical data distributions. Design the Memory System within the Agent-Memory-World Model architecture, which manages the full lifecycle of streaming memory to enable lifelong adaptation.
 
 #### **Key Contributions:**
-- **Streaming Memory Aggregation:** Develop a memory post-processing module inspired by the [delta-mem](https://arxiv.org/abs/2605.12357) to aggregate compressed representations into fixed-size states, preventing the linear growth of memory tokens.
-- **Unified Actor-Compressor Architecture:**  Design a novel architecture unifying the Actor and Compressor. It introduces an RNN-style memory at LLM layers, utilizing dedicated read/write mechanisms and cross-attention for layer-wise memory injection.
+- **Streaming Memory Aggregation:** Developed a memory post-processing module inspired by the [delta-mem](https://arxiv.org/abs/2605.12357) to aggregate compressed representations into fixed-size states, preventing the linear growth of memory tokens.
+- **Unified Actor-Compressor Architecture:**  Designed a novel architecture unifying the Actor and Compressor. It introduced an RNN-style memory at LLM layers, utilizing dedicated read/write mechanisms and cross-attention for layer-wise memory injection.
 
 <div align="center">
   <img src="https://github.com/Mooncakebro/syb-homepage/blob/main/static/assets/img/agent_memory.png?raw=true" 
@@ -17,16 +17,16 @@ Co-architect an agentic pre-training paradigm for curiosity-driven autonomous ex
 ---
 
 
-### **Industrial Aluminum Processing VLA System Development (Ongoing)** 
+### **Industrial Aluminum Processing VLA System Development** 
 **March 2026 – June 2026 | Robot and AI Lab, Tongji University**  
 *Core R&D Member (VLA & Lifelong Learning Mechanism)*
 
 Contribute to the development of a Vision-Language-Action (VLA) model for industrial aluminum sheet processing, built upon the LeRobot and StarVLA frameworks. Pioneer lifelong imitation learning paradigms to enable continuous, boundary-free skill acquisition in dynamic manufacturing environments.
 
 #### **Key Contributions:**
-- **VLA System Architecture:** Engineer a VLA model for industrial manipulation, leveraging the LeRobot and StarVLA frameworks to bridge high-level semantic instructions with low-level robotic control policies.
-- **Causal-Inspired Feature Enhancement Module:** Design a feature enhancement module inspired by the Front-Door Criterion. Implement an attention-based adaptive gating mechanism to facilitate interaction between visual & goal features and semantic priors (from a frozen VLM), improving model's generalization ability.
-- **Lifelong Learning Mechanism:** Develop a lifelong imitation learning mechanism by adapting the [LEGION](https://www.nature.com/articles/s42256-025-00983-2) framework. Integrate a Dirichlet Process Mixture Model (DPMM) with a Variational Autoencoder (VAE) to build a high-level task encoder, enabling adaptive clustering of streaming tasks and providing robust conditional representations for downstream decoder.
+- **VLA System Architecture:** Engineered a VLA model for industrial manipulation, leveraging the LeRobot and StarVLA frameworks to bridge high-level semantic instructions with low-level robotic control policies.
+- **Causal-Inspired Feature Enhancement Module:** Designed a feature enhancement module inspired by the Front-Door Criterion. Implemented an attention-based adaptive gating mechanism to facilitate interaction between visual & goal features and semantic priors (from a frozen VLM), improving model's generalization ability.
+- **Lifelong Learning Mechanism:** Developed a lifelong imitation learning mechanism by adapting the [LEGION](https://www.nature.com/articles/s42256-025-00983-2) framework. Integrated a Dirichlet Process Mixture Model (DPMM) with a Variational Autoencoder (VAE) to build a high-level task encoder, enabling adaptive clustering of streaming tasks and providing robust conditional representations for downstream decoder.
 
 <!-- <div align="right">
   <img src="https://github.com/Mooncakebro/syb-homepage/blob/main/static/assets/gif/vla_demo.gif?raw=true" 
